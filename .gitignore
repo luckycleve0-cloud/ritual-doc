@@ -1,0 +1,9 @@
+node_modules/
+dist/
+screenshots/
+*.log
+.test-*
+.final-*
+release/
+*.zip
+*.sha256

@@ -1,0 +1,18 @@
+{
+  "name": "ritual-docs",
+  "productName": "Ритуал-Док",
+  "version": "1.0.0",
+  "description": "Учёт договоров и документов ритуальных услуг",
+  "main": "main.js",
+  "author": "Ритуальные услуги",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron . --no-sandbox",
+    "test": "node test/store.test.js",
+    "build:portable": "powershell -ExecutionPolicy Bypass -File tools/build-portable.ps1"
+  },
+  "devDependencies": {
+    "electron": "^45.6.0",
+    "rcedit": "^5.0.2"
+  }
+}
